@@ -279,10 +279,15 @@ form.consult .btn{width:100%}
 .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .about-card{right:14px}}
+/* Projects: contained swipeable carousel at all widths; page never scrolls sideways */
+.projects{max-width:100%;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-snap-type:x mandatory}
+.project{min-width:0;max-width:100%}
+.project-tools{flex-wrap:wrap;max-width:100%}
+.project-tools .line{min-width:24px}
 @media (max-width:860px){
-.projects{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);overflow-x:visible;scroll-snap-type:none;gap:48px;padding-bottom:0}
-.project{min-width:0}
-.project-tools{display:none}
+.projects{grid-auto-flow:column;grid-auto-columns:85%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding-bottom:6px;scrollbar-width:none}
+.projects::-webkit-scrollbar{display:none}
+.project-tools{display:flex;margin-bottom:26px}
 .blog-grid{grid-template-columns:minmax(0,1fr)}
 .project-meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){
